@@ -1,0 +1,27 @@
+# Query: butto
+# ContextLines: 1
+
+5 resultados - 3 arquivos
+
+index.html:
+  12    <link rel="stylesheet" href="styles/index.css">
+  13:   <link rel="stylesheet" href="styles/bottons.css">
+  14    <link rel="stylesheet" href="styles/utility.css"> 
+
+  38  
+  39:       <div class="bottons flex items-center gap-1">
+  40          <a href="#pricing" aria-label="Ver Planos" class="btn btn-md">Ver Planos</a>
+
+styles\hero.css:
+  17  
+  18:     & .bottons {
+  19          justify-content: center;
+
+  40  
+  41:         & .bottons {
+  42              margin-top: 3rem;
+
+styles\index.css:
+  2  @import url(utility.css);
+  3: @import url(bottons.css);
+  4  @import url(social.css);
