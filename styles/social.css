@@ -7,38 +7,32 @@ a.social {
 
     -webkit-background-clip: initial;
     background-clip: initial;
+}
 
-
-  &[aria-label="tiktok"] {
+a.social[aria-label="tiktok"] {
     --bg-img: url(../assets/icons/tiktok.svg);
+}
+a.social[aria-label="tiktok"]:hover {
+    --bg-img: url(../assets/icons/tiktok-hover.svg);
+}
 
-    &:hover {
-        --bg-img: url(../assets/icons/tiktok-hover.svg);
-    }
- }
-
- &[aria-label="instagram"] {
+a.social[aria-label="instagram"] {
     --bg-img: url(../assets/icons/instagram.svg);
+}
+a.social[aria-label="instagram"]:hover {
+    --bg-img: url(../assets/icons/instagram-hover.svg);
+}
 
-    &:hover {
-        --bg-img: url(../assets/icons/instagram-hover.svg);
-    }
- }
-
- &[aria-label="twitter"] {
+a.social[aria-label="twitter"] {
     --bg-img: url(../assets/icons/twitter.svg);
+}
+a.social[aria-label="twitter"]:hover {
+    --bg-img: url(../assets/icons/twitter-hover.svg);
+}
 
-    &:hover {
-        --bg-img: url(../assets/icons/twitter-hover.svg);
-    }
- }
-
- &[aria-label="discord"] {
+a.social[aria-label="discord"] {
     --bg-img: url(../assets/icons/discord.svg);
-
-    &:hover {
-        --bg-img: url(../assets/icons/discord-hover.svg);
-    }
- }
-
+}
+a.social[aria-label="discord"]:hover {
+    --bg-img: url(../assets/icons/discord-hover.svg);
 }
